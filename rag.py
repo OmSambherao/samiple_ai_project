@@ -176,7 +176,7 @@ def load_chunks():
 # -------------------- NEAREST NEIGHBOR SEARCH  --------------------
 
 def search(query, top_k=3):
-
+    load_chunks()
     if not query.strip() or top_k <= 0:
         return []
 
